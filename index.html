@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Maicena: asistente personal con recordatorios, notas, agenda, música, clima y más." />
+<title>Maicena · Asistente personal</title>
+<link rel="icon" type="image/svg+xml" href="assets/girasol.svg" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gs" viewBox="0 0 100 100"><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(0.00 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(25.71 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(51.43 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(77.14 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(102.86 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(128.57 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(154.29 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(180.00 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(205.71 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(231.43 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(257.14 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(282.86 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(308.57 50 50)"/><ellipse cx="50" cy="21" rx="7.5" ry="17" fill="#f2a900" transform="rotate(334.29 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(12.86 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(38.57 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(64.29 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(90.00 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(115.71 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(141.43 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(167.14 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(192.86 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(218.57 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(244.29 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(270.00 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(295.71 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(321.43 50 50)"/><ellipse cx="50" cy="23" rx="7.5" ry="15" fill="#fbbf24" transform="rotate(347.14 50 50)"/><circle cx="50" cy="50" r="17" fill="#5c3416"/><circle cx="50" cy="50" r="12" fill="#7a4a22"/><circle cx="50.0" cy="50.0" r="1.6" fill="#3d210c"/><circle cx="54.4" cy="52.4" r="1.6" fill="#3d210c"/><circle cx="45.7" cy="52.6" r="1.6" fill="#3d210c"/><circle cx="49.9" cy="45.0" r="1.6" fill="#3d210c"/><circle cx="53.3" cy="58.4" r="1.6" fill="#3d210c"/><circle cx="41.1" cy="48.6" r="1.6" fill="#3d210c"/><circle cx="55.7" cy="43.0" r="1.6" fill="#3d210c"/></symbol></svg>
+<div class="app">
+  <div class="main">
+    <header>
+      <div class="brand"><svg class="logo"><use href="#gs"/></svg><b>Maicena</b> <small id="sub"></small></div>
+      <div class="hud"><span id="hf"></span><b id="hh"></b><span id="hw" title="Actualizar clima"></span><span id="ht"></span></div>
+      <div class="hr"><button class="ibtn" id="tema" title="Cambiar tema" aria-label="Cambiar tema">🌓</button><button class="ibtn" id="snd" title="Sonido de notificación"></button><button class="hbtn" id="toggle">Panel</button></div>
+    </header>
+    <div id="chat" aria-live="polite"></div>
+    <div id="mp"><img id="mimg" alt=""><div class="mi"><div class="mt" id="mtit"></div><div class="ma" id="mart"></div><div class="bars off" id="bars"></div><div class="prog"><b id="mprog"></b></div></div><div class="mb"><button id="mplay">Pausar</button><button id="mfull">Completa</button><button id="mclose">Cerrar</button></div></div>
+    <div id="player"><div class="ph"><span id="ptitle"></span><div><a id="pyt" target="_blank" rel="noopener">YouTube</a><button id="pclose">Cerrar</button></div></div><iframe id="pframe" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Reproductor"></iframe></div>
+    <div class="chips" id="chips"></div>
+    <div class="composer">
+      <textarea id="input" rows="1" placeholder="Escribe un mensaje…" autofocus></textarea>
+      <button id="send" aria-label="Enviar mensaje">Enviar</button>
+    </div>
+  </div>
+  <aside id="aside">
+    <div class="tabs" id="tabs">
+      <button class="tab on" data-t="recs">Pendientes<b id="c-recs"></b></button>
+      <button class="tab" data-t="notas">Notas<b id="c-notas"></b></button>
+      <button class="tab" data-t="mem">Memoria<b id="c-mem"></b></button>
+      <button class="tab" data-t="cal">Agenda<b id="c-cal"></b></button>
+    </div>
+    <div class="body" id="body"></div>
+    <div class="foot"><button id="export">Exportar</button><button id="import">Importar</button><input type="file" id="ifile" accept="application/json" hidden><button id="reset">Borrar todo</button></div>
+  </aside>
+</div>
+
+
+<noscript>Maicena necesita JavaScript para funcionar.</noscript>
+<script src="js/utils.js"></script>
+<script src="js/state.js"></script>
+<script src="js/conocimiento.js"></script>
+<script src="js/memoria.js"></script>
+<script src="js/recordatorios.js"></script>
+<script src="js/calculadora.js"></script>
+<script src="js/musica.js"></script>
+<script src="js/servicios.js"></script>
+<script src="js/cerebro.js"></script>
+<script src="js/interfaz.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
